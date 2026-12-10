@@ -102,7 +102,7 @@ private fun ShagRoot(openWorkoutSignal: Int, seedDemoSignal: Int, vm: MainViewMo
     val profileUi by vm.profileUi.collectAsStateWithLifecycle()
     val devMode by vm.devMode.collectAsStateWithLifecycle()
 
-    // Диалоги режима разработчика
+    // Диалоги ручного ввода и тестовых данных
     var runEditor by remember { mutableStateOf<RunEditorTarget?>(null) }
     var showDaySteps by remember { mutableStateOf(false) }
     var confirmWipe by remember { mutableStateOf(false) }

@@ -129,7 +129,7 @@ fun ProfileScreen(
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     Column(Modifier.weight(1f)) {
-                        Text("Режим разработчика", fontSize = 15.sp, color = c.text)
+                        Text("Тестовые инструменты", fontSize = 15.sp, color = c.text)
                         Text("Ручные забеги и тестовые данные", fontSize = 12.sp, color = c.muted)
                     }
                     Switch(
@@ -144,9 +144,9 @@ fun ProfileScreen(
             }
         }
 
-        // ---- Режим разработчика ----
+        // ---- Ручные записи и тестовые данные ----
         if (devMode) {
-            SectionTitle("Разработчик")
+            SectionTitle("Инструменты")
             Card(Modifier.fillMaxWidth(), radius = 20.dp, padding = 0.dp) {
                 ActionRow("Добавить забег", subtitle = "дата, время, длительность, шаги, км", icon = R.drawable.ic_plus, onClick = onAddRun)
                 RowDivider()

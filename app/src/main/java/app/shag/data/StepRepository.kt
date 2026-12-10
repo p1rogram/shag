@@ -31,7 +31,7 @@ class StepRepository(private val db: StepDatabase) {
 
     suspend fun saveWorkout(workout: Workout): Long = dao.insertWorkout(workout)
 
-    // ---------- Режим разработчика ----------
+    // ---------- Ручные записи и тестовые данные ----------
 
     /**
      * Создаёт или обновляет забег, введённый вручную. Если [Workout.manual], его шаги

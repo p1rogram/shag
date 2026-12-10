@@ -160,7 +160,7 @@ private fun TimePickerPopup(initial: LocalTime, onDismiss: () -> Unit, onPick: (
 private val hhmm = DateTimeFormatter.ofPattern("HH:mm", RU)
 
 /**
- * Полноэкранный редактор забега (режим разработчика).
+ * Полноэкранный редактор забега.
  * [existing] == null — новый забег.
  */
 @Composable

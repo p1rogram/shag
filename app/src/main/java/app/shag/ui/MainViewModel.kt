@@ -306,7 +306,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
 
     fun setDevMode(enabled: Boolean) = prefs.setDevMode(enabled)
 
-    // ---------- Режим разработчика ----------
+    // ---------- Ручные записи и тестовые данные ----------
 
     fun saveManualWorkout(old: Workout?, new: Workout) {
         viewModelScope.launch(Dispatchers.IO) {

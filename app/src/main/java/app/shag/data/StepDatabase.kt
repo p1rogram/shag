@@ -31,7 +31,7 @@ data class Workout(
     val startedAt: Long,
     val endedAt: Long,
     val steps: Int,
-    /** Расстояние, введённое вручную (режим разработчика); null — считаем по длине шага. */
+    /** Расстояние, введённое вручную. При null считаем по длине шага. */
     val distanceM: Int? = null,
     /** Забег добавлен вручную, и его шаги разложены в почасовую статистику. */
     @ColumnInfo(defaultValue = "0") val manual: Boolean = false,
