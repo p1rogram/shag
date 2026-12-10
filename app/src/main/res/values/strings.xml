@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Шаг</string>
+    <string name="channel_tracker">Подсчёт шагов</string>
+    <string name="channel_tracker_desc">Постоянное уведомление, пока шагомер считает шаги в фоне</string>
+</resources>
