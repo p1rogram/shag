@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- кольцо прогресса -->
+    <path
+        android:pathData="M54,27 A27,27 0 1,1 30.6,67.5"
+        android:strokeWidth="5"
+        android:strokeColor="@color/volt"
+        android:strokeLineCap="round" />
+    <!-- два следа -->
+    <path
+        android:fillColor="@color/volt"
+        android:pathData="M47,38c-3.6,0 -6,4.2 -6,9.2s2.2,8.8 6,8.8 6,-3.8 6,-8.8 -2.4,-9.2 -6,-9.2z M42.2,59.2h9.6v3.2a4.8,4.8 0 0,1 -9.6,0z" />
+    <path
+        android:fillColor="@color/volt"
+        android:pathData="M63,44c-3.6,0 -6,4.2 -6,9.2s2.2,8.8 6,8.8 6,-3.8 6,-8.8 -2.4,-9.2 -6,-9.2z M58.2,65.2h9.6v2a4.8,4.8 0 0,1 -9.6,0z" />
+</vector>
